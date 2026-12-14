@@ -12,7 +12,7 @@ A tiny flour-dusted kitchen robot hoists its first, hilariously lopsided sourdou
 python3 main.py
 ```
 
-It writes the picture to `/output/entry.png` (1024×1024).
+It writes the picture to `/output/entry.png` (1024×1024, under 1 MiB).
 
 ---
 
